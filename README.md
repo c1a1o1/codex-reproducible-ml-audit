@@ -1,0 +1,19 @@
+# Codex Reproducible ML Audit
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Validator](https://img.shields.io/badge/self--test-python%20scripts%2Fvalidate.py-blue)](#verify)
+
+An **ML reproducibility & data-leakage audit kit** for OpenAI Codex CLI: zero-dependency Python leakage scanner (`scripts/ml_leakage_scanner.py`), experiment hygiene `AGENTS.md`, and three structured `.agents/skills/` playbooks covering ablations, reproducibility, and GPU memory safety.
+
+> Curated alongside the [Free Codex Skills Directory](https://www.freecodexskills.top) — discover verified Codex CLI engineering, security, and ML workflow skills.
+
+## Quick Usage
+
+```bash
+git clone https://github.com/c1a1o1/codex-reproducible-ml-audit.git
+cd codex-reproducible-ml-audit
+python3 scripts/validate.py
+
+# Scan a training script for leakage & missing seeds:
+python3 scripts/ml_leakage_scanner.py tests/leaky_train.py
+```
