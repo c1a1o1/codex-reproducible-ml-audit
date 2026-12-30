@@ -19,6 +19,8 @@ python3 scripts/validate.py
 python3 scripts/ml_leakage_scanner.py tests/leaky_train.py
 ```
 
+> **More in this category:** Browse **105+ free Codex Security Audits & verification skills** (866+ total in the directory) on [Free Codex Skills](https://www.freecodexskills.top/category/security-audits).
+
 ## Live Setup Guide, Interactive Tools & More
 
 - **Setup Guide & Overview**: [Free Codex Skills — codex-reproducible-ml-audit](https://www.freecodexskills.top/tool/codex-reproducible-ml-audit)
